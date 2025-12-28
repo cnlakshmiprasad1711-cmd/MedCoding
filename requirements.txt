@@ -2,8 +2,8 @@
 # Medical Coding RAG Application
 
 # FastAPI Framework
-fastapi==0.109.0
-uvicorn[standard]==0.27.0
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
 python-multipart==0.0.6
 
 # Database
@@ -11,34 +11,27 @@ sqlalchemy==2.0.25
 alembic==1.13.1
 
 # Pydantic for validation
-pydantic==2.5.3
+pydantic==2.6.4
 pydantic-settings==2.1.0
 
 # Document Processing
 pypdf==4.0.1
 python-docx==1.1.0
 
-# Machine Learning & NLP
-sentence-transformers==2.3.1
-torch==2.9.1
-transformers==4.37.2
-accelerate==0.26.1
-
-# Vector Database
-chromadb==0.4.22
-
 # LLM Providers (Optional - install as needed)
-openai==1.10.0
 google-generativeai==0.3.2
 
 # Utilities
-python-dotenv==1.0.0
+python-dotenv==1.0.1
 numpy>=1.24.0
 pandas>=2.0.0
 
 # Development
 pytest==7.4.4
 pytest-asyncio==0.23.3
-httpx==0.26.0
+httpx==0.27.0
 black==24.1.1
 flake8==7.0.0
+
+supabase==2.4.0
+psycopg2-binary==2.9.9
